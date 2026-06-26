@@ -1,0 +1,6 @@
+fixed_intercept = 9.2
+fit_log10 = 3.838720028 * log10(1/epsilon) + 9.2
+fit_log2 = 1.155569874 * log2(1/epsilon) + 9.2
+rmse = 0.8039137534
+r2 = 0.9991111636
+Correction note: the previous Ross/Selinger line used 3.66*log10(1/epsilon)+4, which is dimensionally inconsistent. Ancilla-free synthesis scales around 3*log2(1/epsilon), i.e. about 9.966*log10(1/epsilon), plus lower-order/constant terms. Removed the bogus curve unless exact Ross/Selinger data are generated separately.

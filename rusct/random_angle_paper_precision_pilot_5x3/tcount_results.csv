@@ -1,0 +1,16 @@
+epsilon,log10_inv_epsilon,sample,theta,status,return_code,raw_t_count,expected_t_count,success_probability,t,tdg,h,cx,gate_count,real_epsilon,best_denominator_exponent,best_max_sde_abs2,qasm_file
+1e-11,11,0,0.65442496546397988,ok,0,52,53.3826,0.9741,26,26,51,2,134,9.70452e-14,,,random_angle_paper_precision_pilot_5x3/qasm/eps_1em11_sample_000.qasm
+1e-11,11,1,0.015973694029717832,ok,0,38,43.631,0.870941,25,13,37,2,92,6.57046e-12,,,random_angle_paper_precision_pilot_5x3/qasm/eps_1em11_sample_001.qasm
+1e-11,11,2,1.2962313535830186,ok,0,58,65.0752,0.891276,30,28,59,2,148,9.49699e-14,,,random_angle_paper_precision_pilot_5x3/qasm/eps_1em11_sample_002.qasm
+1e-11,11,3,0.46910238758208017,ok,0,58,64.012,0.90608,37,21,59,2,142,5.38315e-14,,,random_angle_paper_precision_pilot_5x3/qasm/eps_1em11_sample_003.qasm
+1e-11,11,4,0.57869972859679963,ok,0,52,63.4327,0.819766,30,22,52,2,133,9.22331e-13,,,random_angle_paper_precision_pilot_5x3/qasm/eps_1em11_sample_004.qasm
+1e-9,9,0,0.65442496546397988,ok,0,40,42.4237,0.942869,25,15,41,2,99,2.64353e-10,,,random_angle_paper_precision_pilot_5x3/qasm/eps_1em9_sample_000.qasm
+1e-9,9,1,0.015973694029717832,ok,0,36,38.0468,0.946202,19,17,35,2,93,4.4821e-10,,,random_angle_paper_precision_pilot_5x3/qasm/eps_1em9_sample_001.qasm
+1e-9,9,2,1.2962313535830186,ok,0,38,39.079,0.972389,22,16,37,2,96,1.80372e-10,,,random_angle_paper_precision_pilot_5x3/qasm/eps_1em9_sample_002.qasm
+1e-9,9,3,0.46910238758208017,ok,0,38,42.4717,0.894714,20,18,39,2,98,2.77369e-10,,,random_angle_paper_precision_pilot_5x3/qasm/eps_1em9_sample_003.qasm
+1e-9,9,4,0.57869972859679963,ok,0,38,38.8578,0.977924,17,21,39,2,101,1.23913e-10,,,random_angle_paper_precision_pilot_5x3/qasm/eps_1em9_sample_004.qasm
+1e-7,7,0,0.65442496546397988,ok,0,38,38.6863,0.982259,23,15,37,2,94,1.14274e-08,,,random_angle_paper_precision_pilot_5x3/qasm/eps_1em7_sample_000.qasm
+1e-7,7,1,0.015973694029717832,ok,0,48,50.4978,0.950537,30,18,49,2,120,4.46241e-09,,,random_angle_paper_precision_pilot_5x3/qasm/eps_1em7_sample_001.qasm
+1e-7,7,2,1.2962313535830186,ok,0,52,59.4194,0.875135,30,22,51,2,129,7.3456e-09,,,random_angle_paper_precision_pilot_5x3/qasm/eps_1em7_sample_002.qasm
+1e-7,7,3,0.46910238758208017,ok,0,32,34.6981,0.92224,16,16,33,2,86,3.19318e-08,,,random_angle_paper_precision_pilot_5x3/qasm/eps_1em7_sample_003.qasm
+1e-7,7,4,0.57869972859679963,ok,0,30,36.8674,0.813726,16,14,32,2,80,4.7786e-08,,,random_angle_paper_precision_pilot_5x3/qasm/eps_1em7_sample_004.qasm

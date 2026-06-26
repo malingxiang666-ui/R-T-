@@ -1,0 +1,16 @@
+epsilon,log10_inv_epsilon,sample,theta,status,return_code,raw_t_count,expected_t_count,success_probability,t,tdg,h,cx,gate_count,real_epsilon,best_denominator_exponent,best_max_sde_abs2,qasm_file
+1e-35,35,0,0.65442496546397988,ok,0,128,131.523,0.973214,62,66,128,2,326,4.3849e-37,,,random_angle_paper_precision_5x3_c/qasm/eps_1em35_sample_000.qasm
+1e-35,35,1,0.015973694029717832,fail,124,,,,,,,,,8.32603e-39,,,random_angle_paper_precision_5x3_c/qasm/eps_1em35_sample_001.qasm
+1e-35,35,2,1.2962313535830186,ok,0,142,144.615,0.981916,69,73,143,2,361,6.78229e-36,,,random_angle_paper_precision_5x3_c/qasm/eps_1em35_sample_002.qasm
+1e-35,35,3,0.46910238758208017,ok,0,138,139.791,0.98719,77,61,138,2,341,7.21883e-37,,,random_angle_paper_precision_5x3_c/qasm/eps_1em35_sample_003.qasm
+1e-35,35,4,0.57869972859679963,ok,0,128,131.241,0.975303,74,54,128,2,314,5.585e-36,,,random_angle_paper_precision_5x3_c/qasm/eps_1em35_sample_004.qasm
+1e-30,30,0,0.65442496546397988,fail,124,,,,,,,,,8.37122e-31,,,random_angle_paper_precision_5x3_c/qasm/eps_1em30_sample_000.qasm
+1e-30,30,1,0.015973694029717832,ok,0,126,130.288,0.967088,62,64,127,2,321,1.21597e-33,,,random_angle_paper_precision_5x3_c/qasm/eps_1em30_sample_001.qasm
+1e-30,30,2,1.2962313535830186,fail,124,,,,,,,,,7.59364e-31,,,random_angle_paper_precision_5x3_c/qasm/eps_1em30_sample_002.qasm
+1e-30,30,3,0.46910238758208017,ok,0,112,112.099,0.999115,60,52,113,2,282,1.59663e-31,,,random_angle_paper_precision_5x3_c/qasm/eps_1em30_sample_003.qasm
+1e-30,30,4,0.57869972859679963,ok,0,110,117.208,0.938501,57,53,110,2,276,2.03717e-31,,,random_angle_paper_precision_5x3_c/qasm/eps_1em30_sample_004.qasm
+1e-25,25,0,0.65442496546397988,ok,0,96,122.618,0.78292,50,46,97,2,244,3.7681e-28,,,random_angle_paper_precision_5x3_c/qasm/eps_1em25_sample_000.qasm
+1e-25,25,1,0.015973694029717832,ok,0,94,108.475,0.86656,36,58,94,2,251,1.90703e-26,,,random_angle_paper_precision_5x3_c/qasm/eps_1em25_sample_001.qasm
+1e-25,25,2,1.2962313535830186,ok,0,94,111.359,0.844115,48,46,94,2,238,1.11633e-26,,,random_angle_paper_precision_5x3_c/qasm/eps_1em25_sample_002.qasm
+1e-25,25,3,0.46910238758208017,ok,0,96,97.9731,0.979861,48,48,97,2,247,5.54821e-27,,,random_angle_paper_precision_5x3_c/qasm/eps_1em25_sample_003.qasm
+1e-25,25,4,0.57869972859679963,ok,0,100,135.873,0.735983,56,44,99,2,248,6.87123e-26,,,random_angle_paper_precision_5x3_c/qasm/eps_1em25_sample_004.qasm

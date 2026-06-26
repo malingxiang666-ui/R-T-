@@ -1,0 +1,6 @@
+OPENQASM 2.0;
+include "qelib1.inc";
+
+qreg q[1];
+qreg a[1];
+id q[0];

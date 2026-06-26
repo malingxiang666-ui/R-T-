@@ -1,0 +1,10 @@
+Fixed-intercept least squares fit for generated RUS data
+intercept_log10_fixed = 9.2
+slope_log10 = 3.838720028
+fit_log10 = 3.838720028 * log10(1/epsilon) + 9.2
+slope_log2 = 1.155569874
+fit_log2 = 1.155569874 * log2(1/epsilon) + 9.2
+rmse = 0.8039137534
+r2 = 0.9991111636
+paper_fit_log10 = 3.817 * log10(1/epsilon) + 9.2
+paper_fit_log2 = 1.149 * log2(1/epsilon) + 9.2

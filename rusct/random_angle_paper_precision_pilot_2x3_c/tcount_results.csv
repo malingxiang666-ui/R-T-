@@ -1,0 +1,7 @@
+epsilon,log10_inv_epsilon,sample,theta,status,return_code,raw_t_count,expected_t_count,success_probability,t,tdg,h,cx,gate_count,real_epsilon,best_denominator_exponent,best_max_sde_abs2,qasm_file
+1e-35,35,0,0.65442496546397988,ok,0,128,131.523,0.973214,62,66,128,2,326,4.3849e-37,,,random_angle_paper_precision_pilot_2x3_c/qasm/eps_1em35_sample_000.qasm
+1e-35,35,1,0.015973694029717832,ok,0,156,159.039,0.98089,65,91,155,2,405,8.32603e-39,,,random_angle_paper_precision_pilot_2x3_c/qasm/eps_1em35_sample_001.qasm
+1e-30,30,0,0.65442496546397988,ok,0,106,113.916,0.930508,48,58,107,2,276,8.37122e-31,,,random_angle_paper_precision_pilot_2x3_c/qasm/eps_1em30_sample_000.qasm
+1e-30,30,1,0.015973694029717832,ok,0,126,130.288,0.967088,62,64,127,2,321,1.21597e-33,,,random_angle_paper_precision_pilot_2x3_c/qasm/eps_1em30_sample_001.qasm
+1e-25,25,0,0.65442496546397988,ok,0,96,122.618,0.78292,50,46,97,2,244,3.7681e-28,,,random_angle_paper_precision_pilot_2x3_c/qasm/eps_1em25_sample_000.qasm
+1e-25,25,1,0.015973694029717832,ok,0,94,108.475,0.86656,36,58,94,2,251,1.90703e-26,,,random_angle_paper_precision_pilot_2x3_c/qasm/eps_1em25_sample_001.qasm

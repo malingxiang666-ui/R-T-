@@ -1,0 +1,9 @@
+angle_unit: pi/4
+epsilon: 1e-5
+-3: out-3_pi|4_1e-5.qasm
+-2: out-2_pi|4_1e-5.qasm
+-1: out-1_pi|4_1e-5.qasm
+0: out0_pi|4_1e-5.qasm
+1: out1_pi|4_1e-5.qasm
+2: out2_pi|4_1e-5.qasm
+3: out3_pi|4_1e-5.qasm

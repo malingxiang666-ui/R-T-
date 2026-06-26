@@ -1,0 +1,3 @@
+epsilon,log10_inv_epsilon,sample,theta,status,return_code,raw_t_count,expected_t_count,success_probability,t,tdg,h,cx,gate_count,real_epsilon,best_denominator_exponent,best_max_sde_abs2,qasm_file,chunk,source_csv
+1e-25,25,0,0.72163950106874653,ok,0,124,124.378,0.996958,66,58,125,2,312,6.33791e-27,,,paper_precision_more_data_smoke/chunk_000/qasm/eps_1em25_sample_000.qasm,chunk_000,paper_precision_more_data_smoke/chunk_000/tcount_results.csv
+1e-30,30,0,0.72163950106874653,ok,0,122,122.246,0.997989,65,57,122,2,304,1.53541e-32,,,paper_precision_more_data_smoke/chunk_000/qasm/eps_1em30_sample_000.qasm,chunk_000,paper_precision_more_data_smoke/chunk_000/tcount_results.csv

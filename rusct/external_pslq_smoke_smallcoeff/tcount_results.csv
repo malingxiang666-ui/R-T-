@@ -1,0 +1,5 @@
+epsilon,log10_inv_epsilon,sample,theta,status,return_code,pslq_vector,pslq_candidates_tried,raw_t_count,expected_t_count,success_probability,real_epsilon,selected_r,qasm_file
+1e-2,2,0,0.65442496546397988,ok,0,"0,5,-1,-8",3,20,29.6532,0.674463,0.000253965,-4 + -1*sqrt(2),external_pslq_smoke_smallcoeff/qasm/eps_1em2_sample_000_cand_03.qasm
+1e-2,2,1,0.015973694029717832,ok,0,"9,3,2,-6",2,14,15.1822,0.922133,0.000181175,1 + 0*sqrt(2),external_pslq_smoke_smallcoeff/qasm/eps_1em2_sample_001_cand_02.qasm
+1e-3,3,0,0.65442496546397988,ok,0,"0,5,-1,-8",3,20,29.6532,0.674463,0.000253965,-4 + -1*sqrt(2),external_pslq_smoke_smallcoeff/qasm/eps_1em3_sample_000_cand_03.qasm
+1e-3,3,1,0.015973694029717832,ok,0,"9,3,2,-6",2,14,15.1822,0.922133,0.000181175,1 + 0*sqrt(2),external_pslq_smoke_smallcoeff/qasm/eps_1em3_sample_001_cand_02.qasm

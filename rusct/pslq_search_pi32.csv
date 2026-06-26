@@ -1,0 +1,11 @@
+theta,vector,max_coeff_digits,return_code,real_epsilon,denominator_exponent,max_sde_abs2,is_unitary,det_power,out_file
+pi/32,1125,-863,1299,-1062,4,-4,1.52619e-15,57,112,1,0,pslq_search_results/candidate_0001.qasm
+pi/32,51352,-72035,47887,4505,5,-4,4.72541e-20,52,104,1,0,pslq_search_results/candidate_0002.qasm
+pi/32,627039,392548,-37042,-423833,6,-4,3.79167e-23,63,123,1,0,pslq_search_results/candidate_0003.qasm
+pi/32,193988,-3181903,1549105,1192564,7,-4,9.60878e-23,74,147,1,0,pslq_search_results/candidate_0004.qasm
+pi/32,1105876,-2183344,952614,911345,7,-4,1.12843e-26,77,152,1,0,pslq_search_results/candidate_0005.qasm
+pi/32,33784811,-13675291,11207650,-4049041,8,-4,8.93366e-32,71,142,1,0,pslq_search_results/candidate_0006.qasm
+pi/32,58742874,2112571573,1729837708,-4907906714,10,-4,3.75057e-38,78,144,1,0,pslq_search_results/candidate_0007.qasm
+pi/32,7033901203,16987028764,-3316061584,-14324323934,11,-4,9.45569e-43,104,206,1,0,pslq_search_results/candidate_0008.qasm
+pi/32,445206722351,272014628436,-330828443704,159383092235,12,-4,3.93201e-48,106,209,1,0,pslq_search_results/candidate_0009.qasm
+pi/32,1239758599407,374002178918,-562554890696,333444830900,13,-4,4.90671e-51,100,192,1,0,pslq_search_results/candidate_0010.qasm

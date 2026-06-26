@@ -1,0 +1,10 @@
+epsilon,log10_inv_epsilon,sample,theta,status,return_code,t_count,t,tdg,h,cx,gate_count,real_epsilon,best_denominator_exponent,best_max_sde_abs2,qasm_file
+1e-1,1,0,0.65442496546397988,fail,1,,,,,,,,,,random_angle_tcount_results_smoke/qasm/eps_1em1_sample_000.qasm
+1e-1,1,1,0.015973694029717832,fail,-8,,,,,,,0.0159735,,,random_angle_tcount_results_smoke/qasm/eps_1em1_sample_001.qasm
+1e-1,1,2,1.2962313535830186,fail,-8,,,,,,,0.0089467,,,random_angle_tcount_results_smoke/qasm/eps_1em1_sample_002.qasm
+1e-2,2,0,0.65442496546397988,ok,0,22,17,5,22,2,54,0.000253965,18,23,random_angle_tcount_results_smoke/qasm/eps_1em2_sample_000.qasm
+1e-2,2,1,0.015973694029717832,fail,1,,,,,,,,,,random_angle_tcount_results_smoke/qasm/eps_1em2_sample_001.qasm
+1e-2,2,2,1.2962313535830186,fail,-8,,,,,,,0.000157557,,,random_angle_tcount_results_smoke/qasm/eps_1em2_sample_002.qasm
+1e-3,3,0,0.65442496546397988,ok,0,22,17,5,22,2,54,0.000253965,18,23,random_angle_tcount_results_smoke/qasm/eps_1em3_sample_000.qasm
+1e-3,3,1,0.015973694029717832,ok,0,26,13,13,25,2,69,3.15259e-05,19,26,random_angle_tcount_results_smoke/qasm/eps_1em3_sample_001.qasm
+1e-3,3,2,1.2962313535830186,fail,-8,,,,,,,0.000157557,,,random_angle_tcount_results_smoke/qasm/eps_1em3_sample_002.qasm

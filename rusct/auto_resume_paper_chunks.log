@@ -1,0 +1,108 @@
+[2026-06-14 01:37:50] auto resume supervisor started
+[2026-06-14 01:37:50] completed chunks: 73/100
+[2026-06-14 01:37:50] existing runner detected; waiting. active_processes=5
+[2026-06-14 01:47:50] existing runner detected; waiting. active_processes=5
+[2026-06-14 02:02:50] existing runner detected; waiting. active_processes=5
+[2026-06-14 02:17:50] existing runner detected; waiting. active_processes=4
+[2026-06-14 02:27:50] completed chunks: 74/100
+[2026-06-14 02:27:51] existing runner detected; waiting. active_processes=5
+[2026-06-14 02:37:51] completed chunks: 75/100
+[2026-06-14 02:37:51] existing runner detected; waiting. active_processes=5
+[2026-06-14 02:47:51] existing runner detected; waiting. active_processes=5
+[2026-06-14 03:02:51] completed chunks: 76/100
+[2026-06-14 03:02:51] existing runner detected; waiting. active_processes=5
+[2026-06-14 03:12:51] existing runner detected; waiting. active_processes=5
+[2026-06-14 03:27:52] existing runner detected; waiting. active_processes=5
+[2026-06-14 03:37:52] completed chunks: 77/100
+[2026-06-14 03:37:52] existing runner detected; waiting. active_processes=5
+[2026-06-14 03:47:52] existing runner detected; waiting. active_processes=5
+[2026-06-14 04:02:52] existing runner detected; waiting. active_processes=5
+[2026-06-14 04:17:53] existing runner detected; waiting. active_processes=5
+[2026-06-14 04:22:53] completed chunks: 78/100
+[2026-06-14 04:22:53] existing runner detected; waiting. active_processes=5
+[2026-06-14 04:32:53] existing runner detected; waiting. active_processes=5
+[2026-06-14 04:47:53] completed chunks: 79/100
+[2026-06-14 04:47:53] existing runner detected; waiting. active_processes=5
+[2026-06-14 04:57:53] existing runner detected; waiting. active_processes=5
+[2026-06-14 05:07:53] completed chunks: 80/100
+[2026-06-14 05:07:53] existing runner detected; waiting. active_processes=5
+[2026-06-14 05:17:54] existing runner detected; waiting. active_processes=4
+[2026-06-14 05:22:54] completed chunks: 81/100
+[2026-06-14 05:22:54] existing runner detected; waiting. active_processes=5
+[2026-06-14 05:32:54] existing runner detected; waiting. active_processes=5
+[2026-06-14 05:47:54] completed chunks: 82/100
+[2026-06-14 05:47:54] existing runner detected; waiting. active_processes=5
+[2026-06-14 05:57:54] completed chunks: 83/100
+[2026-06-14 05:57:54] existing runner detected; waiting. active_processes=5
+[2026-06-14 06:07:55] existing runner detected; waiting. active_processes=5
+[2026-06-14 06:22:55] existing runner detected; waiting. active_processes=4
+[2026-06-14 06:27:55] completed chunks: 84/100
+[2026-06-14 06:27:55] existing runner detected; waiting. active_processes=5
+[2026-06-14 06:37:55] existing runner detected; waiting. active_processes=5
+[2026-06-14 06:52:55] existing runner detected; waiting. active_processes=5
+[2026-06-14 07:02:56] completed chunks: 85/100
+[2026-06-14 07:02:56] existing runner detected; waiting. active_processes=5
+[2026-06-14 07:12:56] existing runner detected; waiting. active_processes=5
+[2026-06-14 07:22:56] completed chunks: 86/100
+[2026-06-14 07:22:56] existing runner detected; waiting. active_processes=5
+[2026-06-14 07:32:56] existing runner detected; waiting. active_processes=5
+[2026-06-14 07:47:57] existing runner detected; waiting. active_processes=4
+[2026-06-14 07:52:57] completed chunks: 87/100
+[2026-06-14 07:52:57] existing runner detected; waiting. active_processes=5
+[2026-06-14 08:02:57] existing runner detected; waiting. active_processes=5
+[2026-06-14 08:17:57] existing runner detected; waiting. active_processes=5
+[2026-06-14 08:32:57] existing runner detected; waiting. active_processes=5
+[2026-06-14 08:42:57] completed chunks: 88/100
+[2026-06-14 08:42:57] existing runner detected; waiting. active_processes=5
+[2026-06-14 08:52:58] existing runner detected; waiting. active_processes=5
+[2026-06-14 09:07:58] existing runner detected; waiting. active_processes=5
+[2026-06-14 09:22:58] completed chunks: 89/100
+[2026-06-14 09:22:58] existing runner detected; waiting. active_processes=5
+[2026-06-14 09:32:59] existing runner detected; waiting. active_processes=5
+[2026-06-14 09:47:59] existing runner detected; waiting. active_processes=5
+[2026-06-14 10:02:59] completed chunks: 90/100
+[2026-06-14 10:02:59] existing runner detected; waiting. active_processes=5
+[2026-06-14 10:12:59] existing runner detected; waiting. active_processes=5
+[2026-06-14 10:28:00] existing runner detected; waiting. active_processes=5
+[2026-06-14 10:38:00] completed chunks: 91/100
+[2026-06-14 10:38:00] existing runner detected; waiting. active_processes=5
+[2026-06-14 10:48:00] existing runner detected; waiting. active_processes=5
+[2026-06-14 11:03:00] existing runner detected; waiting. active_processes=5
+[2026-06-14 11:18:01] completed chunks: 92/100
+[2026-06-14 11:18:01] existing runner detected; waiting. active_processes=5
+[2026-06-14 11:28:01] existing runner detected; waiting. active_processes=5
+[2026-06-14 11:43:01] existing runner detected; waiting. active_processes=5
+[2026-06-14 11:58:01] completed chunks: 93/100
+[2026-06-14 11:58:01] existing runner detected; waiting. active_processes=5
+[2026-06-14 12:08:02] existing runner detected; waiting. active_processes=5
+[2026-06-14 12:23:02] existing runner detected; waiting. active_processes=5
+[2026-06-14 12:33:02] completed chunks: 94/100
+[2026-06-14 12:33:02] existing runner detected; waiting. active_processes=5
+[2026-06-14 12:43:02] existing runner detected; waiting. active_processes=5
+[2026-06-14 12:58:03] existing runner detected; waiting. active_processes=5
+[2026-06-14 13:13:03] completed chunks: 95/100
+[2026-06-14 13:13:03] existing runner detected; waiting. active_processes=5
+[2026-06-14 13:23:03] existing runner detected; waiting. active_processes=5
+[2026-06-14 13:38:03] existing runner detected; waiting. active_processes=5
+[2026-06-14 13:53:04] existing runner detected; waiting. active_processes=4
+[2026-06-14 13:58:04] completed chunks: 96/100
+[2026-06-14 13:58:04] existing runner detected; waiting. active_processes=5
+[2026-06-14 14:08:04] existing runner detected; waiting. active_processes=5
+[2026-06-14 14:23:04] existing runner detected; waiting. active_processes=5
+[2026-06-14 14:38:05] completed chunks: 97/100
+[2026-06-14 14:38:05] existing runner detected; waiting. active_processes=5
+[2026-06-14 14:48:05] existing runner detected; waiting. active_processes=5
+[2026-06-14 15:03:05] existing runner detected; waiting. active_processes=5
+[2026-06-14 15:18:06] existing runner detected; waiting. active_processes=4
+[2026-06-14 15:23:05] completed chunks: 98/100
+[2026-06-14 15:23:05] existing runner detected; waiting. active_processes=5
+[2026-06-14 15:33:06] existing runner detected; waiting. active_processes=5
+[2026-06-14 15:48:06] existing runner detected; waiting. active_processes=4
+[2026-06-14 15:53:06] completed chunks: 99/100
+[2026-06-14 15:53:06] existing runner detected; waiting. active_processes=5
+[2026-06-14 16:03:06] existing runner detected; waiting. active_processes=5
+[2026-06-14 16:13:06] completed chunks: 100/100
+[2026-06-14 16:13:06] all chunks present
+[2026-06-14 16:13:06] combining final results: python3 combine_paper_style_results.py paper_reproduction_full_1000x25 --out-dir paper_reproduction_full_paper_style --min-exp 11 --max-exp 35
+[2026-06-14 16:13:10] combine exit code: 0
+[2026-06-14 16:13:10] auto resume supervisor finished
